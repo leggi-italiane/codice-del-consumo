@@ -114,7 +114,7 @@
 - [Art. 91. · Modifiche delle condizioni contrattuali](art-091.md)
 - [Art. 92. · Diritti del consumatore in caso di recesso o annullamento del servizio](art-092.md)
 - [Art. 93. · Mancato o inesatto adempimento](art-093.md)
-- [Art. 94. · Responsabilita' per danni alla persona](art-094.md)
+- [Art. 94. · (Responsabilita' per danni alla persona)](art-094.md)
 - [Art. 95. · Responsabilita' per danni diversi da quelli alla persona](art-095.md)
 - [Art. 96. · Esonero di responsabilita'](art-096.md)
 - [Art. 97. · Diritto di surrogazione](art-097.md)
