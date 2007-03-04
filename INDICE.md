@@ -172,6 +172,7 @@
 - [Art. 142. · Modifiche al codice civile](art-142.md)
 - [Art. 143. · Irrinunciabilita' dei diritti](art-143.md)
 - [Art. 144. · Aggiornamenti](art-144.md)
+- [Art. 144-bis. · (Cooperazione tra le autorita' nazionali per la tutela dei consumatori)](art-144-bis.md)
 - [Art. 145. · Competenze delle regioni e delle province autonome](art-145.md)
 - [Art. 146. · Abrogazioni](art-146.md)
 - [firme](altro/conclusions.md)
