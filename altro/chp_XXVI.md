@@ -1,1 +1,1 @@
-## Parte VI · DISPOSIZIONI FINALI - - - -
+## Titolo III GARANZIA LEGALE DI CONFORMITA' E GARANZIE COMMERCIALI PER I BENI DI CONSUMO Capo I Della vendita dei beni di consumo

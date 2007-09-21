@@ -1,1 +1,1 @@
-## Capo II Servizi turistici
+## Sezione IV Diritto di recesso
