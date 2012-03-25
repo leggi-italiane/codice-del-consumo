@@ -55,6 +55,7 @@
 - [Art. 35. · Forma e interpretazione](art-035.md)
 - [Art. 36. · Nullita' di protezione](art-036.md)
 - [Art. 37. · Azione inibitoria](art-037.md)
+- [Art. 37-bis. · (Tutela amministrativa contro le clausole vessatorie)](art-037-bis.md)
 - [Art. 38. · Rinvio](art-038.md)
 - [Titolo II ESERCIZIO DELL'ATTIVITA' COMMERCIALE Capo I Disposizioni generali](altro/chp_XIII.md)
 - [Art. 39. · Regole nelle attivita' commerciali](art-039.md)
