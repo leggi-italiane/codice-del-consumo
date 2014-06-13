@@ -1,1 +1,1 @@
-## Sezione IV Diritto di recesso
+## Sezione III Altri diritti del consumatore

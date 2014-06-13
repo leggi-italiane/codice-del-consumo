@@ -2,9 +2,9 @@
 
 1. Il Ministero dello sviluppo economico, salve le disposizioni in materia bancaria, finanziaria, assicurativa e di sistemi di pagamento e le competenze delle autorita' indipendenti di settore, che continuano a svolgere le funzioni di autorita' competente ai sensi dell'articolo 3, lettera c), del regolamento (CE) n. 2006/2004 del Parlamento europeo e del Consiglio, del 27 ottobre 2004, nonche´ le disposizioni vigenti nelle ulteriori materie per le quali e' prevista la competenza di altre autorita' nazionali, svolge le funzioni di autorita' competente, ai sensi del medesimo articolo 3, lettera c), del citato regolamento (CE) n. 2006/2004, in materia di:
 
-a) servizi turistici, di cui alla parte III, titolo IV, capo II;
+a) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
-b) clausole abusive nei contratti stipulati con i consumatori, di cui alla parte III, titolo I;
+b) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
 c) garanzia nella vendita dei beni di consumo, di cui alla parte IV, titolo III, capo I;
 
@@ -12,11 +12,11 @@ d) credito al consumo, di cui alla parte III, titolo II, capo II, sezione I;
 
 e) commercio elettronico, di cui alla parte III, titolo III, capo II;
 
-f) contratti negoziati fuori dai locali commerciali, di cui alla parte III, titolo III, capo I, sezione I;
+f) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
-g) contratti a distanza, di cui alla parte III, titolo III, capo I, sezione II;
+g) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
-h) contratti relativi all'acquisizione di un diritto di godimento ripartito di beni immobili, di cui alla parte III, titolo IV, capo I.
+h) contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio, di cui alla parte III, titolo IV, capo I.
 
 2. Il Ministero dello sviluppo economico esercita tutti i poteri di cui al citato regolamento (CE) n. 2006/2004, nelle materie di cui al comma 1, anche con riferimento alle infrazioni lesive degli interessi collettivi dei consumatori in ambito nazionale.
 
