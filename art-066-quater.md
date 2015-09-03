@@ -4,4 +4,4 @@
 
 2. L'operatore puo' adottare appositi codici di condotta, secondo le modalita' di cui all'articolo 27-bis.
 
-3. Per la risoluzione delle controversie sorte dall'esatta applicazione dei contratti disciplinati dalle disposizioni delle Sezioni da I a IV del presente capo e' possibile ricorrere alle procedure di mediazione, di cui al decreto legislativo 4 marzo 2010, n. 28. E' fatta salva la possibilita' di utilizzare le procedure di negoziazione volontaria e paritetica previste dall'articolo 2, comma 2, dello stesso decreto legislativo 4 marzo 2010, n. 28.
+3. Per la risoluzione delle controversie sorte dall'esatta applicazione dei contratti disciplinati dalle disposizioni delle sezioni da I a IV del presente capo e' possibile ricorrere alle procedure di risoluzione extragiudiziale delle controversie, di cui alla parte V, titolo II-bis, del presente codice.
