@@ -34,7 +34,7 @@ a) ai servizi finanziari, diversi dal servizio di gestione su base individuale d
 
 b) alle polizze di assicurazione viaggio e bagagli o alle analoghe polizze assicurative a breve termine di durata inferiore a un mese;
 
-c) ai contratti interamente eseguiti da entrambe le parti su esplicita richiesta scritta del consumatore prima che quest'ultimo eserciti il suo diritto di recesso ...;
+c) ai contratti interamente eseguiti da entrambe le parti su esplicita richiesta scritta del consumatore prima che quest'ultimo eserciti il suo diritto di recesso;
 
 d) alle dichiarazioni dei consumatori rilasciate dinanzi ad un pubblico ufficiale a condizione che il pubblico ufficiale confermi che al consumatore sono garantiti i diritti di cui all'articolo 67-undecies, comma 1.
 
