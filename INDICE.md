@@ -178,7 +178,6 @@
 - [XXIX](altro/chp_XXIX.md)
 - [Art. 136. · Consiglio nazionale dei consumatori e degli utenti](art-136.md)
 - [Art. 137. · Elenco delle associazioni dei consumatori e degli utenti rappresentative a livello nazionale](art-137.md)
-- [Art. 138. · Agevolazioni e contributi](art-138.md)
 - [Titolo II ACCESSO ALLA GIUSTIZIA](altro/chp_XXX.md)
 - [Art. 139. · Legittimazione ad agire](art-139.md)
 - [Art. 140. · Procedura](art-140.md)
