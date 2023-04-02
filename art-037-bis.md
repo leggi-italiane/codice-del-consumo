@@ -8,6 +8,24 @@ In caso di inottemperanza, a quanto disposto dall'Autorita' ai sensi dell'artico
 
 In caso di inottemperanza alle disposizioni di cui al presente comma, l'Autorita' applica una sanzione amministrativa pecuniaria da 5.000 euro a 50.000 euro.
 
+2-bis. Qualora l'Autorita' accerti, in alcuno dei contratti di cui al comma 1, l'utilizzo di clausole vessatorie come definite all'articolo 33, comma 1, applica una sanzione amministrativa pecuniaria nella misura prevista dall'articolo 27, comma 9, primo periodo. In caso di sanzioni inflitte a norma dell'articolo 21 del regolamento (UE) 2017/2394 del Parlamento europeo e del Consiglio, del 12 dicembre 2017, l'importo massimo della sanzione irrogata dall'Autorita' e' pari al 4 per cento del fatturato annuo del professionista realizzato in Italia ovvero negli Stati membri dell'Unione europea interessati dalla relativa violazione.
+
+2-ter. Ai fini dell'irrogazione delle sanzioni di cui al comma 2-bis, l'Autorita' tiene conto, ove appropriato, dei seguenti criteri non esaustivi:
+
+a) la natura, gravita', entita' e durata della violazione;
+
+b) le eventuali azioni intraprese dal professionista per attenuare il danno subito dai consumatori o per porvi rimedio;
+
+c) eventuali violazioni commesse in precedenza dal professionista;
+
+d) i benefici finanziari conseguiti o le perdite evitate dal professionista in conseguenza della violazione, se i relativi dati sono disponibili;
+
+e) le sanzioni inflitte al professionista per la medesima violazione in altri Stati membri in casi transfrontalieri, in cui informazioni relative a tali sanzioni sono disponibili attraverso il meccanismo istituito dal citato regolamento (UE) 2017/2394;
+
+f) eventuali altri fattori aggravanti o attenuanti applicabili alle circostanze del caso.
+
+2-quater. Per le sanzioni amministrative pecuniarie inflitte ai sensi del presente articolo si osservano, in quanto applicabili, le disposizioni contenute nel capo I, sezione I e negli articoli 26, 27, 28 e 29 della legge 24 novembre 1981, n. 689. Il pagamento delle sanzioni amministrative di cui al presente articolo e' effettuato entro trenta giorni dalla notifica del provvedimento dell'Autorita'.
+
 3. Le imprese interessate hanno facolta' di interpellare preventivamente l'Autorita' in merito alla vessatorieta' delle clausole che intendono utilizzare nei rapporti commerciali con i consumatori secondo le modalita' previste dal regolamento di cui al comma 5. L'Autorita' si pronuncia sull'interpello entro il termine di centoventi giorni dalla richiesta, salvo che le informazioni fornite risultino gravemente inesatte, incomplete o non veritiere. Le clausole non ritenute vessatorie a seguito di interpello non possono essere successivamente valutate dall'Autorita' per gli effetti di cui al comma 2. Resta in ogni caso ferma la responsabilita' dei professionisti nei confronti dei consumatori.
 
 4. In. materia di tutela giurisdizionale, contro gli atti dell'Autorita', adottati in applicazione del presente articolo, e' competente il giudice amministrativo. E' fatta salva la giurisdizione del giudice ordinario sulla validita' delle clausole vessatorie e sul risarcimento del danno.
