@@ -90,6 +90,7 @@
 - [Art. 63. · Passaggio del rischio](art-063.md)
 - [Art. 64. · Comunicazione telefonica](art-064.md)
 - [Art. 65. · Pagamenti supplementari](art-065.md)
+- [Art. 65-bis. · (Contratti di servizi a tacito rinnovo).](art-065-bis.md)
 - [Sezione IV Disposizioni generali](altro/chp_XX.md)
 - [Art. 66. · Tutela amministrativa e giurisdizionale](art-066.md)
 - [Art. 66-bis. · Foro competente](art-066-bis.md)
