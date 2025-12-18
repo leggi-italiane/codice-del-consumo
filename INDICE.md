@@ -22,7 +22,7 @@
 - [Art. 13. · Definizioni](art-013.md)
 - [Art. 14. · Campo di applicazione](art-014.md)
 - [Art. 15. · Modalita' di indicazione del prezzo per unita' di misura](art-015.md)
-- [Art. 15-bis. · (Disposizioni in materia di riporzionamento dei prodotti preconfezionati).](art-015-bis.md)
+- [Art. 15-bis. · (Disposizioni in materia di riporzionamento dei prodotti preconfezionati)](art-015-bis.md)
 - [Art. 16. · Esenzioni](art-016.md)
 - [Art. 17. · Sanzioni](art-017.md)
 - [Art. 17-bis. · (Annunci di riduzione di prezzo).](art-017-bis.md)
