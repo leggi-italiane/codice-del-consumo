@@ -8,7 +8,7 @@ b) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
 c) garanzia nella vendita dei beni di consumo, di cui alla parte IV, titolo III, capo I;
 
-d) credito al consumo, di cui alla parte III, titolo II, capo II, sezione I;
+d) LETTERA ABROGATA DAL D.LGS. 31 DICEMBRE 2025, N. 212;
 
 e) commercio elettronico, di cui alla parte III, titolo III, capo II;
 
@@ -18,7 +18,7 @@ g) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
 h) contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio, di cui alla parte III, titolo IV, capo I.
 
-2. Il Ministero dello sviluppo economico e le altre autorita' competenti ai sensi dell'articolo 3, numero 6), del regolamento (UE) 2017/2394, che dispongono di tutti i poteri minimi di cui all'articolo 9 dello stesso regolamento e li esercitano conformemente all'articolo 10 del medesimo regolamento, conservano gli ulteriori e piu' ampi poteri loro attribuiti dalla normativa vigente. Con riferimento alle infrazioni lesive degli interessi collettivi dei consumatori in ambito nazionale, escluse dall'applicazione del citato regolamento (UE) 2017/2394, le autorita' di cui al primo periodo del presente comma, fermi restando gli ulteriori e piu' ampi poteri loro attribuiti dalla normativa vigente, esercitano i medesimi poteri di indagine e di esecuzione di cui all'articolo 9 del citato regolamento, in conformita' all'articolo 10 del medesimo regolamento, con facolta' di avvalersi anche di soggetti appositamente incaricati, che acquisiscono i dati, le notizie e le informazioni secondo le competenze e le modalita' stabilite dai rispettivi regolamenti
+2. Il Ministero dello sviluppo economico e le altre autorita' competenti ai sensi dell'articolo 3, numero 6), del regolamento (UE) 2017/2394, che dispongono di tutti i poteri minimi di cui all'articolo 9 dello stesso regolamento e li esercitano conformemente all'articolo 10 del medesimo regolamento, conservano gli ulteriori e piu' ampi poteri loro attribuiti dalla normativa vigente. Con riferimento alle infrazioni lesive degli interessi collettivi dei consumatori in ambito nazionale, escluse dall'applicazione del citato regolamento (UE) 2017/2394, le autorita' di cui al primo periodo del presente comma, fermi restando gli ulteriori e piu' ampi poteri loro attribuiti dalla normativa vigente, esercitano i medesimi poteri di indagine e di esecuzione di cui all'articolo 9 del citato regolamento, in conformita' all'articolo 10 del medesimo regolamento, con facolta' di avvalersi anche di soggetti appositamente incaricati, che acquisiscono i dati, le notizie e le informazioni secondo le competenze e le modalita' stabilite dai rispettivi regolamenti.
 
 3. Per lo svolgimento dei compiti di cui ai commi 1 e 2, il Ministero dello sviluppo economico puo' avvalersi delle camere di commercio, industria, artigianato e agricoltura, nonche´ del Corpo della Guardia di finanza che agisce con i poteri ad esso attribuiti per l'accertamento dell'imposta sul valore aggiunto e delle imposte sui redditi. Puo' inoltre definire forme di collaborazione con altre pubbliche amministrazioni. Limitatamente ai poteri di cui all'articolo 139, puo' avvalersi delle associazioni dei consumatori e degli utenti di cui all'articolo 137.
 
