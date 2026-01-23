@@ -1,1 +1,1 @@
-## Sezione IV Disposizioni generali
+## Sezione III Altri diritti del consumatore

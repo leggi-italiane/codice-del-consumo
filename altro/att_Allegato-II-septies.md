@@ -20,7 +20,7 @@
 
 10) Decreto legislativo 30 giugno 2003, n. 196, recante «Codice in materia di protezione dei dati personali», in attuazione della direttiva 2002/58/CE del Parlamento europeo e del Consiglio, del 12 luglio 2002, relativa al trattamento dei dati personali e alla tutela della vita privata nel settore delle comunicazioni elettroniche («direttiva relativa alla vita privata e alle comunicazioni elettroniche»): articoli da 4 a 8 e 13.
 
-11) Articoli dal 67-bis al 67-vicies bis del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229», in attuazione della direttiva 2002/65/CE del Parlamento europeo e del Consiglio, del 23 settembre 2002, concernente la commercializzazione a distanza di servizi finanziari ai consumatori e che modifica la direttiva 90/619/CEE del Consiglio e le direttive 97/7/CE e 98/27/CE.
+11) Articoli dal 59-bis al 59-terdecies, del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", in attuazione della direttiva (UE) 2023/2673 del Parlamento europeo e del Consiglio, del 22 novembre 2023, che modifica la direttiva 2011/83/UE per quanto riguarda i contratti di servizi finanziari conclusi a distanza e abroga la direttiva 2002/65/CE.
 
 12) Regolamento (CE) 2002/178 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l'Autorita' europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare.
 

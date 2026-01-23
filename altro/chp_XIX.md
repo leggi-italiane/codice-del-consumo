@@ -1,1 +1,1 @@
-## Sezione III Altri diritti del consumatore
+## Sezione II-bis · COMMERCIALIZZAZIONE A DISTANZA DI SERVIZI FINANZIARI AI CONSUMATORI
