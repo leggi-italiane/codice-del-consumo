@@ -107,6 +107,7 @@
 - [Art. 65. · Pagamenti supplementari](art-065.md)
 - [Art. 65-bis. · (Contratti di servizi a tacito rinnovo).](art-065-bis.md)
 - [Sezione IV Disposizioni generali](altro/chp_XXI.md)
+- [Art. 65-ter. · (Avviso armonizzato ed etichetta armonizzata).](art-065-ter.md)
 - [Art. 66. · Tutela amministrativa e giurisdizionale](art-066.md)
 - [Art. 66-bis. · Foro competente](art-066-bis.md)
 - [Art. 66-ter. · Carattere imperativo](art-066-ter.md)
@@ -260,3 +261,4 @@
 - [ALLEGATO II-quinquies](altro/att_Allegato-II-quinquies.md)
 - [ALLEGATO II-sexies](altro/att_Allegato-II-sexies.md)
 - [Allegato II-septies](altro/att_Allegato-II-septies.md)
+- [Allegato II-octies](altro/att_Allegato-II-octies.md)

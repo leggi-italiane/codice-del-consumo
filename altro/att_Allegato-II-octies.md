@@ -1,0 +1,13 @@
+## Allegato II-octies
+
+Parte 1
+
+AVVISO ARMONIZZATO SULLA GARANZIA LEGALE DI CONFORMITA'
+
+Parte di provvedimento in formato grafico
+
+Parte 2
+
+ETICHETTA ARMONIZZATA PER LA GARANZIA COMMERCIALE DI DURABILITA'
+
+Parte di provvedimento in formato grafico
