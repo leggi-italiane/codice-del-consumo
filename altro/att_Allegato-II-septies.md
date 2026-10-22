@@ -135,3 +135,5 @@
 67) Regolamento (UE) 2022/1925 del Parlamento europeo e del Consiglio, del 14 settembre 2022, relativo a mercati equi e contendibili nel settore digitale e che modifica le direttive (UE) 2019/1937 e (UE) 2020/1828 (regolamento sui mercati digitali).
 
 68) Regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio, del 19 ottobre 2022, relativo a un mercato unico dei servizi digitali e che modifica la direttiva 2000/31/CE (regolamento sui servizi digitali).
+
+69) Articoli da 127-bis a 127-undecies, 129, 133, 135-bis, 135-ter e 135 vicies-quater del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", in attuazione della direttiva (UE) 2024/1799 del Parlamento europeo e del Consiglio, del 13 giugno 2024, recante norme comuni che promuovono la riparazione dei beni e che modifica il regolamento (UE) 2017/2394 e le direttive (UE) 2019/771 e (UE) 2020/1828.

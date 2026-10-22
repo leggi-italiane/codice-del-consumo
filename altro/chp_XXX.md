@@ -1,1 +1,1 @@
-## Capo Ibis Dei contratti di fornitura di contenuto digitale e di servizi digitali
+## Titolo III GARANZIA LEGALE DI CONFORMITA' E GARANZIE COMMERCIALI PER I BENI DI CONSUMO Capo I Della vendita di beni

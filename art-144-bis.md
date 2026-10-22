@@ -6,7 +6,7 @@ a) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
 b) LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21;
 
-c) garanzia nella vendita dei beni di consumo, di cui alla parte IV, titolo III, capo I;
+c) LETTERA ABROGATA DAL D.LGS. 25 SETTEMBRE 2026, N. 176;
 
 d) LETTERA ABROGATA DAL D.LGS. 31 DICEMBRE 2025, N. 212;
 

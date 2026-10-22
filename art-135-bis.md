@@ -1,4 +1,4 @@
-## Art. 135-bis. · (Rimedi).
+## Art. 135-bis. · (Rimedi)
 
 1. In caso di difetto di conformita' del bene, il consumatore ha diritto al ripristino della conformita', o a ricevere una riduzione proporzionale del prezzo, o alla risoluzione del contratto sulla base delle condizioni stabilite nei seguenti commi.
 
@@ -9,6 +9,8 @@ a) il valore che il bene avrebbe in assenza del difetto di conformita';
 b) l'entita' del difetto di conformita'; e
 
 c) la possibilita' di esperire il rimedio alternativo senza notevoli inconvenienti per il consumatore.
+
+2-bis. Prima di fornire il rimedio per rendere conformi i beni, il venditore informa il consumatore del suo diritto di scegliere tra riparazione e sostituzione, nonche' in merito all'eventuale estensione del periodo di responsabilita' di cui all'articolo 133, comma 1-bis.
 
 3. Il venditore puo' rifiutarsi di rendere conformi i beni se la riparazione e la sostituzione sono impossibili o se i costi che il venditore dovrebbe sostenere sono sproporzionati, tenuto conto di tutte le circostanze, comprese quelle di cui al comma 2, lettere a) e b).
 
